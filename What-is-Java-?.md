@@ -21,7 +21,10 @@ ________________________________________________________________________________
 * Desktop Applications like _adobe reader, media player, anti virus_
 * Web Applications like _irctc.co.in , geeksforgeeks.com_
 * Enterprise Applications like _banking application_
-
+* Mobile Applications
+* Embedded System
+* Robotics
+* Games,etc.
 
 
 
