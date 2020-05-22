@@ -28,6 +28,14 @@ ________________________________________________________________________________
 ________________________________________________________________________________________________________
 ### Java Platforms / Editions
 **Java SE (Java Standard Edition)**
-It includes core topics like OOPS, String, Regex, IO Stream, Exception, Inner classes, Multithreading, Collection, etc.
- 
+It includes core topics like OOPS, String, Regex, IO Stream, Exception, Inner classes, Multithreading, Collection, etc. It includes Java programming APIs such as java.lang, java.io, java.net, java.util, java.sql, java.math etc.
+
+**Java EE (Java Enterprise Edition)** 
+It is mainly used to develop web and enterprise applications. It is built on the top of the Java SE platform. It includes topics like Servlet, JSP, Web Services, EJB, JPA, etc.
+
+**Java ME (Java Micro Edition)**
+It is a micro platform which is mainly used to develop mobile applications.
+
+**JavaFX**
+It is used to develop rich internet applications. It uses a light-weight user interface API. JavaFX is a set of graphics and media packages that enables developers to design, create, test, debug, and deploy rich client applications that operate consistently across diverse platforms.
 
