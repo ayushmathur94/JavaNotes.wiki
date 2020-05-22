@@ -24,7 +24,10 @@ ________________________________________________________________________________
 * Mobile Applications
 * Embedded System
 * Robotics
-* Games,etc.
-
-
+* Games, etc.
+________________________________________________________________________________________________________
+### Java Platforms / Editions
+**Java SE (Java Standard Edition)**
+It includes core topics like OOPS, String, Regex, IO Stream, Exception, Inner classes, Multithreading, Collection, etc.
+ 
 
