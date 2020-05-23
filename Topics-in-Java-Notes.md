@@ -3,10 +3,10 @@
 * **Data Types**
 * **Operators** 
 * **keywords**
-* **this keyword**
-* **static keyword**
-* **super keyword**
-* **final keyword** 
+* **this** keyword
+* **static** keyword
+* **super** keyword
+* **final** keyword 
 * **Control Statements**
 * **continue**
 * **break**
