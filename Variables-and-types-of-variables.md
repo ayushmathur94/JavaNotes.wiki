@@ -3,11 +3,13 @@ Variable is name of area allocated in memory. A variable is assigned with a data
 
 `int data=50;  //Here data is variable  `
 
-### Types of Variables
+### Typ Instance Variablees of Variables
 There are three types of variables in Java :
-* **local variable**
 * **instance variable**
+* **local variable**
 * **static variable**
+________________________________________________________________________________________
 
-[typesofvariableimage](https://static.javatpoint.com/core/images/types-of-variables1.png)
+ 1. Instance Variable
 
+    A variable declared inside the class but outside the body of method,
