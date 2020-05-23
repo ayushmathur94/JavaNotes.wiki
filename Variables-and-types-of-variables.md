@@ -15,7 +15,8 @@ ________________________________________________________________________________
     A variable _**declared inside the class but outside the body of method or constructor**_, is called instance variable. 
     Instance variables are _**non-static**_ variables. 
     
-    As instance variables are declared in a class, these variables are _**created when an object of the class is created**_ and destroyed when the object is destroyed. 
+    As instance variables are declared in a class, these variables are _**created when an object of the class is 
+    created**_ and destroyed when the object is destroyed. 
 
     Instance Variable can be accessed only by creating objects (of class).
 
@@ -24,7 +25,7 @@ ________________________________________________________________________________
 
     Initialization of Instance Variable is not Mandatory. Its default value is 0
 
-    Each object (of class) will have its own copy of instance variable
+    Each object (of class) will have its own copy of instance variable.
 
 ___________________________________________________________________________________________________
 
