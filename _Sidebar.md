@@ -1,1 +1,1 @@
-[Topics in java](https://github.com/ayushmathur94/JavaNotes/wiki/Topics-in-Java-Notes)
+[Topics in Java](https://github.com/ayushmathur94/JavaNotes/wiki/Topics-in-Java-Notes)
