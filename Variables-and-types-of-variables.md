@@ -12,25 +12,25 @@ ________________________________________________________________________________
 
  1. **Instance Variable**
 
-    A variable _**declared inside the class but outside the body of method or constructor**_, is called instance variable. 
-    Instance variables are _**non-static**_ variables. 
+    A variable **declared inside the class but outside the body of method or constructor**, is called instance variable. 
+    Instance variables are **non-static** variables. 
     
-    As instance variables are declared in a class, these variables are _**created when an object of the class is 
-    created**_ and destroyed when the object is destroyed. 
+    As instance variables are declared in a class, these variables are **created when an object of the class is 
+    created** and destroyed when the object is destroyed. 
 
-    Instance Variable can be accessed only by creating objects (of class).
+    Instance Variable can be **accessed only by creating objects** (of class).
 
     We may use access specifiers for instance variables. If we do not specify any access specifier 
     then the default access specifier will be used.
 
-    Initialization of Instance Variable is not Mandatory. Its default value is 0
+    **Initialization of Instance Variable is not Mandatory**. Its default value is 0
 
-    Each object (of class) will have its own copy of instance variable.
+    **Each object (of class) will have its own copy of instance variable.**
 
 ### Rules for Instance variable in Java
-* Instance variables _can use any of the four access levels (modifiers) i.e. public, private, protected, default._
-* Instance Variable _can be marked final._
-* Instance Variable _can marked transient._
+* Instance variables **can use any of the four access levels (modifiers) i.e. public, private, protected, default**.
+* Instance Variable **can be marked final**.
+* Instance Variable **can marked transient**.
 * Instance Variable **cannot be abstract.**
 * Instance Variable **cannot be marked static. Instance Variable cannot have a Static modifier as it will become a Class level variable.**
 * Instance Variable **cannot be marked synchronized**
