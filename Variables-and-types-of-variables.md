@@ -44,26 +44,26 @@ ________________________________________________________________________________
    A variable **declared inside the body of the method is called local variable**. We can use this variable only within 
    that method and the other methods in the class aren't even aware that the variable exists.
 
-   These variable are created when the block is entered or the function is called and destroyed after exiting from the 
+   These variable are **created when the block is entered or the function is called** and destroyed after exiting from the 
    block or when the call returns from the function.
 
-   Initialization of Local Variable is Mandatory.
+   **Initialization of Local Variable is Mandatory.**
 
-   Local variables cannot use any of the access level since its scope is only inside the method.
+   **Local variables cannot use any of the access level since its scope is only inside the method.**
 
-   Final is the Only Non Access Modifier that can be applied to a local variable.
+   **Final is the Only Non Access Modifier that can be applied to a local variable.**
 
 ___________________________________________________________________________________________________________________
 
 3. **Static variable**
 
-     static variable means it is class level variable i.e. _**memory allocation for static variable happens only once when the class is loaded in the memory**_.
+     static variable means it is class level variable i.e. **memory allocation for static variable happens only once when the class is loaded in the memory**.
 
-    Unlike instance variables, we can only have one copy of a static variable per class irrespective of how many objects we create.
+    **Unlike instance variables, we can only have one copy of a static variable per class irrespective of how many objects we create.**
 
-    Initialization of Static Variable is not Mandatory. Its default value is 0
+    **Initialization of Static Variable is not Mandatory.** Its default value is 0
 
-    To access static variables, we need not create an object of that class, we can simply access the variable as :
+    **To access static variables, we need not create an object of that class, we can simply access the variable as :**
 
     <code> class_name.variable_name;
 
