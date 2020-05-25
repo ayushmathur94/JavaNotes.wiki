@@ -2,5 +2,7 @@
 
 [What is Java ? ](https://github.com/ayushmathur94/JavaNotes/wiki/What-is-Java-%3F)
 
+[access modifiers (public, private, protected, default)](https://github.com/ayushmathur94/JavaNotes/wiki/access-modifiers-(public,-private,-protected,-default))
+
 [ Variables and types of variables](https://github.com/ayushmathur94/JavaNotes/wiki/Variables-and-types-of-variables)
 
