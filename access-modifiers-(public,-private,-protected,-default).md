@@ -23,13 +23,13 @@ ________________________________________________________________________________
 
 ________________________________________________________________________________________________________________________
 
-### 1. public keyword
+### 1. public 
 
   **If a class member is “public” then it can be accessed from anywhere.** 
 
 [Public Access Modifier Simple Example](https://github.com/ayushmathur94/JavaNotes/tree/master/src/public_access_modifier)
 
-### 2. private keyword
+### 2. private 
 **If a class member is “private” then it will be accessible only inside the same class.** 
 
 This is **the most restricted access** and the class member will not be visible to the outer world not even to other class of same package
@@ -46,7 +46,7 @@ Role of private
 
 [private constructor Example ](https://github.com/ayushmathur94/JavaNotes/blob/master/src/private_access_modifier/ConstructorConceptPvt.java)
 
-### 3. protected keyword
+### 3. protected 
 **If class member is “protected” then it will be accessible only to the classes in the same package and to the subclasses  or sub classes in different package**
 
 **protected** modifier is **less restricted than private**. 
@@ -54,3 +54,14 @@ Role of private
 Usually, we use this keyword to make sure the class variables are accessible only to the subclasses.
 
 [protected access modifier example](https://github.com/ayushmathur94/JavaNotes/tree/master/src/protected_access_modifier)
+
+### 4. default 
+If a class member **doesn’t have any access modifier specified, then it’s treated with default access.**
+
+The data members, class or methods  having default access modifier (i.e. doesn’t have any access modifier specified) are **accessible only within the same package.**
+
+default is **more restrictive than protected, and public**.  &nbsp; **_Less restrictive than_ private**.
+
+**(Least Accessible) _private < default < protected < public_ (Most Accessible)**
+
+[default access modifier example](https://github.com/ayushmathur94/JavaNotes/tree/master/src/default_access_modifier)
