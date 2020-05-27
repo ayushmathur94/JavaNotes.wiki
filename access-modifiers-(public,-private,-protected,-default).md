@@ -37,3 +37,6 @@ This is **the most restricted access** and the class member will not be visible 
 Usually, we keep class variables as private and methods that are **intended to be used only inside the class** as private.
 
 Also in wrapper classes, class variables are kept as private and  getter-setter methods (with public accessmodifiers) are provided to work with them.
+
+[Private Access Modifier Simple Example](https://github.com/ayushmathur94/JavaNotes/tree/master/src/private_access_modifier)
+
