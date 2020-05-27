@@ -32,7 +32,7 @@ ________________________________________________________________________________
 ### 2. private keyword
 **If a class member is “private” then it will be accessible only inside the same class.** 
 
-This is **the most restricted access** and the class member will not be visible to the outer world. 
+This is **the most restricted access** and the class member will not be visible to the outer world not even to other class of same package
 
 Usually, we keep class variables as private and methods that are **intended to be used only inside the class** as private.
 
