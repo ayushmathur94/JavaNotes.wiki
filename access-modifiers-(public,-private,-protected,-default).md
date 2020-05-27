@@ -27,4 +27,4 @@ ________________________________________________________________________________
 
   If a class member is “public” then it can be accessed from anywhere. 
 
-[Public Access Modifier Simple Example](https://github.com/ayushmathur94/JavaNotes/blob/master/src/public_access_modifier/PublicAccessModDemo.java)
+[Public Access Modifier Simple Example](https://github.com/ayushmathur94/JavaNotes/tree/master/src/public_access_modifier)
