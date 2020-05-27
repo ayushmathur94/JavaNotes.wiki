@@ -48,7 +48,9 @@ Role of private
 
 ### 3. protected keyword
 **If class member is “protected” then it will be accessible only to the classes in the same package and to the subclasses  or sub classes in different package**
-This modifier is less restricted from private. 
+
+**protected** modifier is **less restricted than private**. 
 
 Usually, we use this keyword to make sure the class variables are accessible only to the subclasses.
 
+[protected access modifier example](https://github.com/ayushmathur94/JavaNotes/tree/master/src/protected_access_modifier)
