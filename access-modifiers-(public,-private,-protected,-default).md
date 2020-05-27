@@ -42,12 +42,13 @@ Also in wrapper classes, class variables are kept as private and  getter-setter 
 
 Role of private 
 
-If you make any class constructor private, you cannot create the instance of that class from outside the class.
+**If you make any class constructor private, you cannot create the instance of that class from outside the class.**
 
 [private constructor Example ](https://github.com/ayushmathur94/JavaNotes/blob/master/src/private_access_modifier/ConstructorConceptPvt.java)
 
 ### 3. protected keyword
-**If class member is “protected” then it will be accessible only to the classes in the same package and to the subclasses.** 
-This modifier is less restricted from private but more restricted from public access.
+**If class member is “protected” then it will be accessible only to the classes in the same package and to the subclasses  or sub classes in different package**
+This modifier is less restricted from private. 
+
 Usually, we use this keyword to make sure the class variables are accessible only to the subclasses.
 
