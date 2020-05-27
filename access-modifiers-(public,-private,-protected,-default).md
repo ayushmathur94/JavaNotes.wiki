@@ -27,21 +27,4 @@ ________________________________________________________________________________
 
   If a class member is “public” then it can be accessed from anywhere. 
 
-//save by A.java  
-  
-package pack;  
-public class A{  
-public void msg(){System.out.println("Hello");}  
-}  
-//save by B.java  
-  
-package mypack;  
-import pack.*;  
-  
-class B{  
-  public static void main(String args[]){  
-   A obj = new A();  
-   obj.msg();  
-  }  
-}  
-Output:Hello
+[Public Access Modifier Simple Example](https://github.com/ayushmathur94/JavaNotes/blob/master/src/public_access_modifier/PublicAccessModDemo.java)
