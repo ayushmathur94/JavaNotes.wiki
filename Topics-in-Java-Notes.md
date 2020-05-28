@@ -1,11 +1,11 @@
 * **What is java** 
 * **access modifiers (public, private, protected, default)**
+* **static**  &nbsp; keyword 
 * **Variables and types of variables**
 * **Data Types**
 * **Operators** 
 * **keywords**
 * **this**   &nbsp; keyword  
-* **static**  &nbsp; keyword 
 * **super**  &nbsp; keyword  
 * **final**  &nbsp; keyword    
 * **Abstract** &nbsp; keyword  
