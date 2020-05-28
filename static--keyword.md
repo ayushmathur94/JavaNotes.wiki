@@ -1,5 +1,5 @@
 ## static keyword
 
-static keyword is used to create a Class level variable in java. static variables and methods are part of the class, not the instances of the class.
+**static keyword is used to create a Class level variable in java. &nbsp; i.e. static variables and methods are part of the class, not the instances of the class.**
 
-![static](https://drive.google.com/drive/folders/1fjk1ZtWf-uXmc-h2vgR-b7EjiHV5af4e)
+[static keyword img1](https://drive.google.com/drive/folders/17jEYa9j4hgQ5Zzy1UhGLbFK9De-9MWPr)
