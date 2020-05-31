@@ -12,32 +12,51 @@ ________________________________________________________________________________
 
 **1. static variables**
 
-When a variable is declared as static, then a single copy  of variable is created and shared among all objects at class level.
+    Eg:
+    static int count;
 
-We can create static variables at class-level only.  
+    private static int count;
+
+    public static String str;
+
+    public static final String DB_USER = "myuser";
+
+* When a variable is declared as static, then a single copy  of variable is created and shared among all objects at class level.
+
+* We can create static variables at class-level only.  &nbsp; [static local variables are not allowed in Java.](https://github.com/ayushmathur94/JavaNotes/blob/5fa33e3784e9a4097e096d35fd7d920b89919887/src/static_keyword/static_variable/onlyclasslevel/ClassLevelStaticVar.java)
+
+* Usually, static variables are used with the final keyword for common resources or constants that can be used by all the objects.
+
+* If the static variable is not private, we can access it with _**ClassName.variableName**_
+
+* static block and static variables are executed in order they are present in a program
+
+* Since static variables are shared across all the instances of Object, they are not thread safe.
 
 
 
 
-Eg:
-  static int count;
+
+
+
+
 
 
 
 _____________________________________________________________________________________________________________
 **2. static methods** 
 
-Eg:
+    Eg:
 
-   static void foo() {
+    static void foo() {
 
        }
 _________________________________________________________________________________________________________________
 **3. static block**
 
-Eg:
+    Eg:
 
-  static {
+     static {
 
     // some code
 
@@ -45,12 +64,12 @@ Eg:
 ___________________________________________________________________________________________________________________
 **4. static inner class**
 
-Eg: 
+    Eg: 
 
-class Test{
+    class Test{
 
-static class InnerStaticClass{
+    static class InnerStaticClass{
 
-}
+    }
 
-} 
+    } 
