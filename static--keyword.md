@@ -9,10 +9,20 @@ When a member is declared static, it can be accessed before any objects of its c
 __________________________________________________________________________________________________________________________
 
 ### static keyword usage
+
 **1. static variables**
+
+When a variable is declared as static, then a single copy  of variable is created and shared among all objects at class level.
+
+We can create static variables at class-level only.  
+
+
+
 
 Eg:
   static int count;
+
+
 
 _____________________________________________________________________________________________________________
 **2. static methods** 
