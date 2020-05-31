@@ -29,7 +29,7 @@ ________________________________________________________________________________
 
 * If the static variable is not private, we can access it with _**ClassName.variableName**_
 
-* static block and static variables are executed in order they are present in a program
+* static block and static variables are executed in order they are present in a program. &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/static_keyword/static_variable/staticlassblockseq/StaticClassndBlock.java)   
 
 * Since static variables are shared across all the instances of Object, they are not thread safe.
 
