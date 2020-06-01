@@ -55,15 +55,17 @@ A static method can access static data member and can change the value of it.
 A static method can be invoked without the need for creating an instance (reference object) of the class.
 
 Static methods have several restrictions :
-* static methods can only directly call other static methods only. see here
+* static methods can only directly call other static methods only. [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/static_keyword/static_method/StaticMethodDemo.java)
 * static methods can only directly access other static data.
 * static methods can not refer to this or super in any way.
+
+</br>
 
     Eg:
 
     static void foo() {
-
-       }
+    
+    }
 _________________________________________________________________________________________________________________
 **3. static block**
 
