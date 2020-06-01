@@ -1,6 +1,8 @@
 ## static keyword
 
-**static keyword is used to create a Class level variable in java. &nbsp; i.e. static variables and methods are part of the class, not the instances of the class.**
+**static keyword is used to create a Class level variable in java. &nbsp; i.e. static variables and methods are part of the class, not the instances of the class.** 
+
+The static variable gets memory only once in the class area at the time of class loading.
 
 When a member is declared static, it can be accessed before any objects of its class are created, and without reference to any object.
 
@@ -44,6 +46,18 @@ ________________________________________________________________________________
 
 _____________________________________________________________________________________________________________
 **2. static methods** 
+When a method is declared with static keyword, it is known as static method.
+
+Same as static variable, static method belong to class and not to class instances.
+
+A static method can access static data member and can change the value of it.
+
+A static method can be invoked without the need for creating an instance (reference object) of the class.
+
+Static methods have several restrictions :
+* static methods can only directly call other static methods only. see here
+* static methods can only directly access other static data.
+* static methods can not refer to this or super in any way.
 
     Eg:
 
