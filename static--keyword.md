@@ -38,12 +38,6 @@ ________________________________________________________________________________
 [we can change static var value](https://github.com/ayushmathur94/JavaNotes/blob/master/src/static_keyword/static_variable/CanVChngeStaticVarVal/CanChangeStaticVarVal.java)
 
 
-
-
-
-
-
-
 _____________________________________________________________________________________________________________
 **2. static methods** 
 When a method is declared with static keyword, it is known as static method.
@@ -77,9 +71,29 @@ ________________________________________________________________________________
 
      }
 
+Java static block is the group of statements that gets executed when the class is loaded into memory by Java ClassLoader.
 
-___________________________________________________________________________________________________________________
+Static block is used to initialize the static variables of the class. Mostly it's used to create static resources when the class is loaded.
+
+We can't access non-static variables in the static block.
+
+We can have multiple static blocks in a class, although it doesn't make much sense. Static block code is executed only once when the class is loaded into memory.
+
+It is executed before the main method at the time of classloading.
+_________________________________________________________________________________________________________________
 **4. static inner class**
+
+We can not declare top-level class with a static modifier, but can declare nested classes as static.  
+
+A static nested class may be instantiated without instantiating its outer class.
+
+A nested static class can access only the static members of the outer class.
+
+      OuterClass.NestedStaticClass printerObj 
+            = new OuterClass.NestedStaticClass(); 
+  
+
+</br>
 
     Eg: 
 
@@ -90,3 +104,4 @@ ________________________________________________________________________________
     }
 
     } 
+
