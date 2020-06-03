@@ -1,1 +1,12 @@
-aaffd
+# abstract  keyword
+* The abstract keyword is used to achieve abstraction in Java.
+* abstract keyword is a non-access modifier which is used to create abstract class and method but 
+* An abstract keyword cannot be used with variables and constructors.
+* We cannot use the abstract keyword with the final.
+* In java, you will never see a class or method declared with both final and abstract keywords. For classes, final is used to prevent inheritance whereas abstract classes depends upon their child classes for complete implementation. In cases of methods, final is used to prevent overriding whereas abstract methods needs to be overridden in sub-classes.
+
+
+## Abstract Class
+* Abstract class in java can't be instantiated. i.e. an instance of an abstract class cannot be created, However, we can have references of abstract class type. &nbsp; [_abstract_class_cannot_be_instantiated_](https://github.com/ayushmathur94/JavaNotes/blob/master/src/abstract_keyword/abstract_class/exampleone/AbstractClassInstCannot.java)
+
+It’s not necessary for an abstract class to have abstract method.We can mark a class as abstract even if it doesn’t declare any abstract methods.
