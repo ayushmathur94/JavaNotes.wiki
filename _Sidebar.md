@@ -6,5 +6,7 @@
 
 [**static keyword**](https://github.com/ayushmathur94/JavaNotes/wiki/static--keyword)
 
+[**abstract keyword**](https://github.com/ayushmathur94/JavaNotes/wiki/abstract--keyword)
+
 [ **Variables and types of variables**](https://github.com/ayushmathur94/JavaNotes/wiki/Variables-and-types-of-variables)
 
