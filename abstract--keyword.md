@@ -13,4 +13,11 @@
 &nbsp; [_abstract_class_without_abstract_method_](https://github.com/ayushmathur94/JavaNotes/blob/master/src/abstract_keyword/abstract_class/exampletwo/AbstractClassWithoutAbstMethod.java)
 
 
+    If abstract class doesn’t have any method implementation, its better to use interface because java doesn’t support multiple class inheritance.
+
+* An abstract class can contain constructors. And a constructor of abstract class is called when an instance of a inherited class is created.  [*constructor_of_abstract_class*](https://github.com/ayushmathur94/JavaNotes/blob/master/src/abstract_keyword/abstract_class/examplethree/ConstructorofAbstractClass.java) 
+
+*  Abstract classes can also have final methods (just final without abstract) (methods that cannot be overridden). For example, the following program compiles and runs fine. [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/abstract_keyword/abstract_class/examplefour/FinalMethodinAbstClass.java)
+
+
 
