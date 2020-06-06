@@ -20,4 +20,9 @@
 *  Abstract classes can also have final methods (just final without abstract) (methods that cannot be overridden). &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/abstract_keyword/abstract_class/examplefour/FinalMethodinAbstClass.java)
 
 
+## Abstract Method
+We can use abstract keyword to create an abstract method, an abstract method doesn’t have body.
+
+
+
 
