@@ -23,6 +23,8 @@
 ## Abstract Method
 We can use abstract keyword to create an abstract method, an abstract method doesn’t have body.
 
+The method which is declared with abstract keyword and doesn't have any implementation is known as an abstract method.
+
 
 
 
