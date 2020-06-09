@@ -73,6 +73,9 @@ ________________________________________________________________________________
 
 Java static block is the group of statements that gets executed when the class is loaded into memory by Java ClassLoader.
 
+code inside static block is executed only once: the first time the class is loaded into memory.
+
+
 Static block is used to initialize the static variables of the class. Mostly it's used to create static resources when the class is loaded.
 
 We can't access non-static variables in the static block.
