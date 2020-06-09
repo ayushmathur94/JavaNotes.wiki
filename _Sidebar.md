@@ -8,5 +8,7 @@
 
 [**abstract keyword**](https://github.com/ayushmathur94/JavaNotes/wiki/abstract--keyword)
 
+[**final keyword**](https://github.com/ayushmathur94/JavaNotes/wiki/final-keyword)
+
 [ **Variables and types of variables**](https://github.com/ayushmathur94/JavaNotes/wiki/Variables-and-types-of-variables)
 
