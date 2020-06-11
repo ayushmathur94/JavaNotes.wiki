@@ -2,13 +2,13 @@
 * **access modifiers (public, private, protected, default)**
 * **static**  &nbsp; keyword 
 * **Abstract** &nbsp; keyword 
+* **final**  &nbsp; keyword  
+* **this**   &nbsp; keyword  
+* **super**  &nbsp; keyword
 * **Variables and types of variables**
 * **Data Types**
 * **Operators** 
 * **keywords**
-* **this**   &nbsp; keyword  
-* **super**  &nbsp; keyword  
-* **final**  &nbsp; keyword    
 * **Native** &nbsp; keyword 
 * **Synchronized**  &nbsp; keyword 
 * **Transient** &nbsp; keyword
