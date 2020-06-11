@@ -1,5 +1,6 @@
 The final keyword in Java can be used with variables, methods, and classes.
-In broader context we use final keyword with variables  = To create constants 
+
+In broader context we use final keyword with variables  --> To create constants 
 Final Methods ---> to prevent method overriding 
 final class --> to prevent inheritance
 
