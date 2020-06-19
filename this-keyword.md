@@ -21,10 +21,13 @@ To solve this problem, we use this keyword with a field to point to the instance
 
 5.) ‘this’ keyword can be used to invoke current class method (implicitly). &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/thiskeyword/pointfive/InvokecurrclasmethThis.java)
 
+6.) Using ‘this’ keyword as an argument in the constructor call. &nbsp;[see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/thiskeyword/pointsix/Bclass.java)
 
 
 
 
+
+Reference -:
 [journaldev](https://www.journaldev.com/30873/java-this-keyword)
 
 [geeksforgeeks](https://www.geeksforgeeks.org/this-reference-in-java/)
