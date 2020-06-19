@@ -13,7 +13,11 @@ To solve this problem, we use this keyword with a field to point to the instance
 
 1.) Java ‘this’ keyword can be used to refer current class instance variable. &nbsp; [see here ](https://github.com/ayushmathur94/JavaNotes/blob/master/src/thiskeyword/pointone/ThiskeywordCurr.java)
 
-2.) We can use this() to invoke current class constructor. We can also pass parameters in this() statement.
+2.) We can use this() to invoke current class constructor. We can also pass parameters in this() statement. &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/thiskeyword/pointtwo/ToInvokeCurClassConstructor.java)
+
+3.) We can use ‘this’ keyword to return current class instance. &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/thiskeyword/pointthree/CurrClassInstanceusinThis.java)
+
+4.) The ‘this’ keyword can be passed as an argument in method call. &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/thiskeyword/pointfour/ArgumentinMethodCallThis.java)
 
 
 
