@@ -19,6 +19,10 @@ To solve this problem, we use this keyword with a field to point to the instance
 
 4.) The ‘this’ keyword can be passed as an argument in method call. &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/thiskeyword/pointfour/ArgumentinMethodCallThis.java)
 
+5.) ‘this’ keyword can be used to invoke current class method (implicitly). &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/blob/master/src/thiskeyword/pointfive/InvokecurrclasmethThis.java)
+
+
+
 
 
 [journaldev](https://www.journaldev.com/30873/java-this-keyword)
