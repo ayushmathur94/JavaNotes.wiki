@@ -12,5 +12,7 @@
 
 [**this keyword**](https://github.com/ayushmathur94/JavaNotes/wiki/this-keyword)
 
-[ **Variables and types of variables**](https://github.com/ayushmathur94/JavaNotes/wiki/Variables-and-types-of-variables)
+[**super keyword**](https://github.com/ayushmathur94/JavaNotes/wiki/super-keyword)
+
+[**Variables and types of variables**](https://github.com/ayushmathur94/JavaNotes/wiki/Variables-and-types-of-variables)
 
