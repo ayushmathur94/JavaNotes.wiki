@@ -74,6 +74,11 @@ The keyword “super” came into the picture with the concept of Inheritance.
 
 **1. Use of super with variables :** &nbsp; This scenario **occurs when a child class (derived class) and parent class (base class) has same data members.** In that case there is a possibility of ambiguity for the JVM. &nbsp; [see here](https://github.com/ayushmathur94/JavaNotes/tree/master/src/superkeyword/withvariables)  &nbsp; Eg -: If both parent class and subclass have a member maxSpeed, We could access maxSpeed of parent class in subclass using super keyword.
 
-**2. Use of super with methods:** &nbsp; This is used when we want to call parent class method. So whenever a parent and child class have same named methods then to resolve ambiguity we use super keyword. 
+**2. Use of super with methods :** &nbsp; This is used when we want to call parent class method. **So whenever a parent and child class have same named methods** then to resolve ambiguity we use super keyword. 
+
+
+**3. Use of super with constructors :** &nbsp; super keyword can also be used to access the parent class constructor from child class. ‘’super’ can call both parametric as well as non parametric constructors.
+
+_**If a subclass constructor invokes a constructor of its superclass, either explicitly or implicitly, you might think that a whole chain of constructors called, all the way back to the constructor of Object Class. This, in fact, is the case. It is called constructor chaining.**_
 
 
