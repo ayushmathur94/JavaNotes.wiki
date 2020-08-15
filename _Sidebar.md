@@ -16,3 +16,6 @@
 
 [**Variables and types of variables**](https://github.com/ayushmathur94/JavaNotes/wiki/Variables-and-types-of-variables)
 
+[**Data Types in Java**](https://github.com/ayushmathur94/JavaNotes/wiki/Data-Types-in-Java)
+
+
