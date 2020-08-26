@@ -16,4 +16,44 @@ A variable of a Non Primitive / object type is also called a reference. The vari
 
 
 ### PRIMITIVE DATA TYPES 
-boolean, char, int, short, byte, long, float and double
+boolean, char, short, byte, int,  long, float and double
+
+1.) boolean : &nbsp; This is used for storing logical values. boolean data type represents only one bit of information either true or false. This type is generally returned by relational operators. 
+
+* Wrapper Class: Boolean
+* This data type is used for simple flags that track true/false conditions.
+* Default value is false.
+      
+      Syntax -:
+      boolean isDeleted ;
+      boolean isPresent = true;
+
+2.) char : &nbsp; We use this data type to store characters. The char data type is a single 16-bit Unicode character. Java uses a UNICODE, internationally accepted character set. 
+
+* Wrapper Class: Character
+* Size : 2 byte ( 16 bits )
+* Minimum value: '\u0000' (or 0).
+* Maximum value: '\uffff' (or 65,535).
+* Default value: null ('\u0000').
+* Example: char letterA ='a';
+
+      Why is the size of char is 2 byte in java..?
+      In other languages like C/C++ uses only ASCII characters and to represent all ASCII characters 8-bits is enough,
+      But java uses Unicode system not ASCII code system and to represent Unicode system 8 bit is not enough to represent all characters 
+      so java uses 2 byte for characters.
+
+
+3.) short : &nbsp; The short data type is a 16-bit signed two’s complement integer.  The short data type can also be used to save memory  in situations where the memory savings actually matters. A short data type is 2 times smaller than an integer.
+
+* Wrapper Class : Short
+* Minimum value : -32,768 (-2^15)
+* Maximum value : 32,767 (2^15 -1)
+* Default value: 0
+* Example: short s = 10, short r = -1000;
+
+4.) byte : The byte data type is an 8-bit signed two’s complement integer. The byte data type is used to save memory in large arrays where the memory savings is most required. It saves space because a byte is 4 times smaller than an integer. 
+
+
+     
+
+
