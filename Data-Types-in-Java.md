@@ -5,8 +5,12 @@ This means that, in Java, each data type has its own strict definition. There ar
 ![datatype](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20191105111644/Data-types-in-Java.jpg).
 
 
-Two categories of Data Types -:  &nbsp;
-Primitive Data Types  &nbsp; &nbsp; &nbsp; &nbsp; Non Primitive Data Types
+Two categories of Data Types -:  &nbsp; &nbsp;
+Primitive Data Types  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Non Primitive Data Types / Object Type / Reference Type
 
 
+
+**A variable of a _primitive data type_ contains the value directly in the memory allocated to the variable.** For instance, a number or a character.
  
+A variable of a Non Primitive / object type is also called a reference. The variable itself does not contain the object, but contains a reference to the object. The reference points to somewhere else in memory where the whole object is stored. Via the reference stored in the variable you can access fields and methods of the referenced object. It is possible to have/access many different variables via referencing the same object. This is not possible with primitive data types. Eg-: Wrapper Class Objects, Pojo objects etc.
+
