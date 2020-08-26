@@ -5,4 +5,8 @@ This means that, in Java, each data type has its own strict definition. There ar
 ![datatype](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20191105111644/Data-types-in-Java.jpg).
 
 
+Two categories of Data Types -:  &nbsp;
+Primitive Data Types  &nbsp; &nbsp; &nbsp; &nbsp; Non Primitive Data Types
 
+
+ 
