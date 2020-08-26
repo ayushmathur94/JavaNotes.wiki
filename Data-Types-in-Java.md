@@ -14,3 +14,7 @@ Primitive Data Types  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Non Primit
  
 A variable of a Non Primitive / object type is also called a reference. The variable itself does not contain the object, but contains a reference to the object. The reference points to somewhere else in memory where the whole object is stored. Via the reference stored in the variable you can access fields and methods of the referenced object. It is possible to have/access many different variables via referencing the same object. This is not possible with primitive data types. &nbsp; Eg-: Wrapper Class Objects, Pojo objects etc.
 
+
+PRIMITIVE DATA TYPES 
+
+boolean, char, int, short, byte, long, float and double
