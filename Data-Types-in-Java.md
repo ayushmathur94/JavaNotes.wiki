@@ -66,8 +66,36 @@ boolean, char, short, byte, int,  long, float and double
 * Maximum value: (2^31 -1)
 * The default value: 0
 * Example: int a = 50000, int b = -20
+     
+              Note: In Java SE 8 and later, we can use the int data type to represent an unsigned 32-bit integer, which has value in the 
+              range [0, 2^32-1]. Use the Integer class to use int data type as an unsigned integer.
 
 6.) long : &nbsp; Long data type is a 64-bit signed two’s complement integer.
 
+* Wrapper Class: Long
+* Minimum value: (-2^63)
+* Maximum value: (2^63 -1)
+* Default value: 0L
+* Example: long a = 100000L, long b = -600000L; 
+
+        Note: In Java SE 8 and later, you can use the long data type to represent an unsigned 64-bit long, which has a minimum value of 
+        0 and a maximum value of 264-1. The Long class also contains methods like compareUnsigned, divideUnsigned etc to support 
+        arithmetic operations for unsigned long.
+
+
+7.) float : &nbsp; The float data type is a single-precision 32-bit IEEE 754 floating point. Float is mainly used to save memory in large arrays of floating point numbers.
+
+* Wrapper Class: Float
+* Default value: 0.0f
+* Values range: upto 7 decimal digits
+* size : 4 byte ( 32 bits )
+
+8.) double:  &nbsp; double data type is a double-precision 64-bit IEEE 754 floating point. For decimal values, this data type is generally the default choice. This data type should never be used for precise values, such as currency.
+
+* Wrapper Class: Double
+* Default value: 0.0d
+* size : 8 byte ( 64 bits )
+* Values: upto 16 decimal digits
+* Example: double d1 = 123.400778;
 
 
