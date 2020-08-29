@@ -63,10 +63,11 @@ boolean, char, short, byte, int,  long, float and double
      
 * Wrapper Class: Integer
 * Minimum value: (-2^31)
+* Maximum value: (2^31 -1)
 * The default value: 0
 * Example: int a = 50000, int b = -20
 
-6.) long : 
+6.) long :  Long data type is a 64-bit signed two’s complement integer.
 
 
 
