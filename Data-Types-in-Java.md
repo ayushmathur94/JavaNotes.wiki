@@ -51,7 +51,7 @@ boolean, char, short, byte, int,  long, float and double
 * Default value: 0
 * Example: short s = 10, short r = -1000;
 
-4.) byte : The byte data type is an 8-bit signed two’s complement integer. The byte data type is used to save memory in large arrays where the memory savings is most required. It saves space because a byte is 4 times smaller than an integer. 
+4.) byte : &nbsp; The byte data type is an 8-bit signed two’s complement integer. The byte data type is used to save memory in large arrays where the memory savings is most required. It saves space because a byte is 4 times smaller than an integer. 
 
 * Wrapper Class: Byte
 * Minimum value: -128 (-2^7)
@@ -59,7 +59,7 @@ boolean, char, short, byte, int,  long, float and double
 * Default value: 0
 * Example: byte a = 10 , byte b = -50;
 
-5.) int : int data type is a 32-bit signed two’s complement integer. It is generally used as the default data type for integral values.
+5.) int : &nbsp; int data type is a 32-bit signed two’s complement integer. It is generally used as the default data type for integral values.
      
 * Wrapper Class: Integer
 * Minimum value: (-2^31)
@@ -67,7 +67,7 @@ boolean, char, short, byte, int,  long, float and double
 * The default value: 0
 * Example: int a = 50000, int b = -20
 
-6.) long :  Long data type is a 64-bit signed two’s complement integer.
+6.) long : &nbsp; Long data type is a 64-bit signed two’s complement integer.
 
 
 
