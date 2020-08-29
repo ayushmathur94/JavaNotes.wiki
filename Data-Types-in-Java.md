@@ -53,7 +53,13 @@ boolean, char, short, byte, int,  long, float and double
 
 4.) byte : The byte data type is an 8-bit signed two’s complement integer. The byte data type is used to save memory in large arrays where the memory savings is most required. It saves space because a byte is 4 times smaller than an integer. 
 
+* Wrapper Class: Byte
+* Minimum value: -128 (-2^7)
+* Maximum value: 127 (2^7 -1)
+* Default value: 0
+* Example: byte a = 10 , byte b = -50;
 
+5.) int : 
      
 
 
