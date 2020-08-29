@@ -59,7 +59,14 @@ boolean, char, short, byte, int,  long, float and double
 * Default value: 0
 * Example: byte a = 10 , byte b = -50;
 
-5.) int : 
+5.) int : int data type is a 32-bit signed two’s complement integer. It is generally used as the default data type for integral values.
      
+* Wrapper Class: Integer
+* Minimum value: (-2^31)
+* The default value: 0
+* Example: int a = 50000, int b = -20
+
+6.) long : 
+
 
 
