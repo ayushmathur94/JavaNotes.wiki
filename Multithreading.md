@@ -20,5 +20,5 @@ but sometimes we wish that a thread could return some value that we can use.
 
 Java Callable interface use Generic to define the return type of Object. Executors class provide useful methods to execute Java Callable in a thread pool. 
 
-Java Future
+Java Future <br />
 Java Callable tasks return java.util.concurrent.Future object. Using Java Future object, we can find out the status of the Callable task and get the returned Object. It provides get() method that can wait for the Callable to finish and then return the result.
