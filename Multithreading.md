@@ -10,3 +10,5 @@ We can set different priorities to different Threads but it doesn’t guarantee 
 We can create Threads by either implementing Runnable interface or by extending Thread Class.
 
 Every java application has at least one thread – main thread. Although there are so many other java threads running in background like memory management, system management, signal processing etc. But from application point of view – main is the first java thread and we can create multiple threads from it.
+
+Implementing Runnable is preferred because java supports implementing multiple interfaces. If you extend Thread class, you can’t extend any other classes.
