@@ -12,3 +12,13 @@ We can create Threads by either implementing Runnable interface or by extending 
 Every java application has at least one thread – main thread. Although there are so many other java threads running in background like memory management, system management, signal processing etc. But from application point of view – main is the first java thread and we can create multiple threads from it.
 
 Implementing Runnable is preferred because java supports implementing multiple interfaces. If you extend Thread class, you can’t extend any other classes.
+
+but sometimes we wish that a thread could return some value that we can use.
+
+    Java 5 introduced java.util.concurrent.Callable interface in concurrency package that is similar 
+    to Runnable interface but it can return any Object and able to throw Exception.
+
+Java Callable interface use Generic to define the return type of Object. Executors class provide useful methods to execute Java Callable in a thread pool. 
+
+Java Future
+Java Callable tasks return java.util.concurrent.Future object. Using Java Future object, we can find out the status of the Callable task and get the returned Object. It provides get() method that can wait for the Callable to finish and then return the result.
