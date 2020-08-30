@@ -8,3 +8,5 @@ Daemon thread is a low priority thread (in context of JVM) that runs in backgrou
 We can set different priorities to different Threads but it doesn’t guarantee that higher priority thread will execute first than lower priority thread. Thread scheduler is the part of Operating System implementation and when a Thread is started, it’s execution is controlled by Thread Scheduler and JVM doesn’t have any control on it’s execution.
 
 We can create Threads by either implementing Runnable interface or by extending Thread Class.
+
+Every java application has at least one thread – main thread. Although there are so many other java threads running in background like memory management, system management, signal processing etc. But from application point of view – main is the first java thread and we can create multiple threads from it.
