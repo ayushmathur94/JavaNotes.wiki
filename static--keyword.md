@@ -6,7 +6,7 @@ The static variable gets memory only once in the class area at the time of class
 
 When a member is declared static, it can be accessed before any objects of its class are created, and without reference to any object.
 
-[static keyword img1](https://drive.google.com/drive/folders/17jEYa9j4hgQ5Zzy1UhGLbFK9De-9MWPr)
+
 
 __________________________________________________________________________________________________________________________
 
