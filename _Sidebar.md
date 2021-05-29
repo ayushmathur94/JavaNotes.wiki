@@ -18,4 +18,5 @@
 
 [**Data Types in Java**](https://github.com/ayushmathur94/JavaNotes/wiki/Data-Types-in-Java)
 
+[**MultiThreading in Java**](https://github.com/ayushmathur94/JavaNotes/wiki/Multithreading)
 
