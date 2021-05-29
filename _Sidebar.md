@@ -20,3 +20,4 @@
 
 [**MultiThreading in Java**](https://github.com/ayushmathur94/JavaNotes/wiki/Multithreading)
 
+[**Exception Handling**](https://github.com/ayushmathur94/JavaNotes/wiki/Exception-Handling)
