@@ -21,3 +21,5 @@
 [**MultiThreading in Java**](https://github.com/ayushmathur94/JavaNotes/wiki/Multithreading)
 
 [**Exception Handling**](https://github.com/ayushmathur94/JavaNotes/wiki/Exception-Handling)
+
+[**Object Oriented Programming (OOPs concepts)**](https://github.com/ayushmathur94/JavaNotes/wiki/Object-Oriented-Programming)
