@@ -2,7 +2,7 @@ Java is statically typed and also a **strongly typed language** because in Java,
 This means that, in Java, each data type has its own strict definition. There are no implicit data type conversions when any conflicts occur between the data types. Any change in data types should be explicitly declared by the programmer.
 
 
-![datatype](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20191105111644/Data-types-in-Java.jpg).
+![datatype](https://github.com/ayushmathur94/JavaNotes/blob/master/DataTypesJava.jpg)
 
 
 Two categories of Data Types -:  &nbsp; &nbsp;
