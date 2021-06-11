@@ -25,3 +25,5 @@
 [**Object Oriented Programming (OOPs concepts)**](https://github.com/ayushmathur94/JavaNotes/wiki/Object-Oriented-Programming)
 
 [**Operators in Java**](https://github.com/ayushmathur94/JavaNotes/wiki/Operators)
+
+[***Scanner Class | stdin stdout***](https://github.com/ayushmathur94/JavaNotes/wiki/stdin--stdout--(Standard-Input---Output-Streams)-%7C--Scanner-class)
