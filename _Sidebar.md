@@ -27,3 +27,5 @@
 [**Operators in Java**](https://github.com/ayushmathur94/JavaNotes/wiki/Operators)
 
 [**Scanner Class | stdin stdout**](https://github.com/ayushmathur94/JavaNotes/wiki/stdin--stdout--(Standard-Input---Output-Streams)-%7C--Scanner-class)
+
+[** To Give Padding in Java**](https://github.com/ayushmathur94/JavaNotes/wiki/Give-Padding-in-Java)
