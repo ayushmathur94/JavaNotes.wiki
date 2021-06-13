@@ -22,6 +22,13 @@ Java provides multithreading support with the Thread class and an application ca
     It is a separate path of execution because each thread runs in a different stack frame. 
     A process may contain multiple threads. Threads share the process resources but still they execute independently.
 
+
+Types of Threads :
+  
+    1. Daemon Threads | Service Threads | 
+    2. Non daemon | User Threads | Custom Threads 
+
+
 There are two types of threads in an application – user thread and daemon thread. When we start an application, main is the first user thread created and we can create multiple user threads as well as daemon threads. When all the user threads are executed, JVM terminates the program.
 
 **_Daemon thread_**  <br />
