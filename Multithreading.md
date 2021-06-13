@@ -6,6 +6,11 @@ Object level locking and class level locking
 
 wait() , notify(), notifyAll()
 
+Concurrency : 
+
+Java provides multithreading support with the Thread class and an application can create multiple threads executing concurrently.
+
+
 
 ### Definition of Thread  
     A thread is a stack created in Java Stack Area. It is a lightweight sub process that executes some task. 
