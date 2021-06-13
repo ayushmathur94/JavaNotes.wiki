@@ -29,6 +29,14 @@ Types of Threads :
     2. Non daemon / User Threads / Custom Threads 
 
 
+
+***Daemon Threads :***   
+   Daemon thread in Java is those thread that runs in the background and mostly created by JVM for performing background tasks
+   like Garbage collection and other housekeeping tasks.
+   They do not prevent the JVM from exiting (even if the daemon thread itself is running) when all the user threads finish their 
+   execution.
+
+
 There are two types of threads in an application – user thread and daemon thread. When we start an application, main is the first user thread created and we can create multiple user threads as well as daemon threads. When all the user threads are executed, JVM terminates the program.
 
 **_Daemon thread_**  <br />
