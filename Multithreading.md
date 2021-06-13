@@ -6,13 +6,12 @@ Object level locking and class level locking
 
 wait() , notify(), notifyAll()
 
+
 ### Definition of Thread  
     A thread is a stack created in Java Stack Area. It is a lightweight sub process that executes some task. 
     It is a separate path of execution because each thread runs in a different stack frame. 
     A process may contain multiple threads. Threads share the process resources but still they execute independently. 
 
-Concurrency : 
-      Java provides multithreading support with the Thread class and an application can create multiple threads executing concurrently.
 
 
 ### Definition of Multithreading
