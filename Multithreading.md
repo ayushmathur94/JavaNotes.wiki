@@ -12,17 +12,15 @@ Java provides multithreading support with the Thread class and an application ca
 
 
 
-### Definition of Thread  
-    A thread is a stack created in Java Stack Area. It is a lightweight sub process that executes some task. 
-    It is a separate path of execution because each thread runs in a different stack frame. 
-    A process may contain multiple threads. Threads share the process resources but still they execute independently. 
-
-
-
 ### Definition of Multithreading
     Multithreading is the process of creating multiple threads in Java Stack Area for executing multiple tasks 
     concurrently to finish their execution in short time by using processor/CPU ideal time effectively. 
 
+
+### Definition of Thread  
+    A thread is a stack created in Java Stack Area. It is a lightweight sub process that executes some task. 
+    It is a separate path of execution because each thread runs in a different stack frame. 
+    A process may contain multiple threads. Threads share the process resources but still they execute independently.
 
 There are two types of threads in an application – user thread and daemon thread. When we start an application, main is the first user thread created and we can create multiple user threads as well as daemon threads. When all the user threads are executed, JVM terminates the program.
 
