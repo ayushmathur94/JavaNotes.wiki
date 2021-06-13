@@ -17,7 +17,7 @@ Concurrency :
 
 ### Definition of Multithreading
     Multithreading is the process of creating multiple threads in Java Stack Area for executing multiple tasks 
-    concurrently to finish their execution in short time by using processor/CPU ideal time effectly. 
+    concurrently to finish their execution in short time by using processor/CPU ideal time effectively. 
 
 
 There are two types of threads in an application – user thread and daemon thread. When we start an application, main is the first user thread created and we can create multiple user threads as well as daemon threads. When all the user threads are executed, JVM terminates the program.
