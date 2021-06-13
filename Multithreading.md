@@ -38,13 +38,13 @@ Types of Threads :
     They do not prevent the JVM from exiting (even if the daemon thread itself is running) when all the user threads finish their 
     execution. ie. JVM doesn't wait for any daemon thread to finish before existing.
 
-**User Threads**
-   
-   A thread that executes main logic of the project is called non daemon or user thread.
-   User Thread or Non-Daemon are designed to execute specific/complex tasks. 
-   The JVM exits when the last non-daemon thread exits. If the main thread wasn't non-daemon 
-   then the JVM would start up and see that there were no non-daemon threads running and would 
-   shutdown immediately. So therefore the main thread must be a non-daemon thread. 
+**User Threads** 
+
+    A thread that executes main logic of the project is called non daemon or user thread.
+    User Thread or Non-Daemon are designed to execute specific/complex tasks. 
+    The JVM exits when the last non-daemon thread exits. If the main thread wasn't non-daemon 
+    then the JVM would start up and see that there were no non-daemon threads running and would 
+    shutdown immediately. So therefore the main thread must be a non-daemon thread. 
 
 
 
