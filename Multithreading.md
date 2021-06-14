@@ -49,7 +49,22 @@ Types of Threads :
 
 
 
+Thread Creation
 
+    We can create a thread by 
+    1.) Extending Thread Class
+    2.) Implementing Runnable Interface
+
+
+Thread Creation by extending Thread Class
+We create a class that extends the java.lang.Thread Class. This class overrides the run() method
+available in Thread Class. A Thread begins its life inside run() method. We create an object of 
+our class and call start() method to start the execution of a thread. start() method invokes
+run() method on the Thread.
+example (give example)
+
+
+Thread Creation by implementing Runnable Interface
 
 
 
