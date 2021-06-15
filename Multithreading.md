@@ -57,14 +57,17 @@ Thread Creation
 
 
 Thread Creation by extending Thread Class
-We create a class that extends the java.lang.Thread Class. This class overrides the run() method
-available in Thread Class. A Thread begins its life inside run() method. We create an object of 
-our class and call start() method to start the execution of a thread. start() method invokes
-run() method on the Thread.
-example (give example)
+
+    We create a class that extends the java.lang.Thread Class. This class overrides the run() method
+    present in Thread Class. A Thread begins its life inside run() method. We create an object of 
+    our class and call start() method to start the execution of a thread. start() method invokes
+    run() method on the Thread.
+    example (give example)
 
 
 Thread Creation by implementing Runnable Interface
+We create a new class which implements java.lang.Runnable interface and override run() method.
+Then we instantiate a Thread class object and call start() method on this object.
 
 
 
