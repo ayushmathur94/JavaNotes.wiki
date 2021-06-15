@@ -36,7 +36,7 @@ Types of Threads :
     like Garbage collection and other housekeeping tasks.
     These are low priority threads (in context of JVM).
     They do not prevent the JVM from exiting (even if the daemon thread itself is running) when all the user threads finish their 
-    execution. ie. JVM doesn't wait for any daemon thread to finish before existing.
+    execution. ie. JVM doesn't wait for any daemon thread to finish before exiting.
 
 **User Threads** 
 
@@ -66,11 +66,19 @@ Thread Creation by extending Thread Class
 
 
 Thread Creation by implementing Runnable Interface
-We create a new class which implements java.lang.Runnable interface and override run() method.
-Then we instantiate a Thread class object and call start() method on this object.
+   
+    We create a new class which implements java.lang.Runnable interface and override run() method.
+    Then we instantiate a Thread class object and call start() method on this object.
 
 
+## Synchronization
+    Threads communicates primarily by sharing access to fields and object references fields refers to. This form of communication 
+    is extremely efficient, but makes two kinds of errors possible: Thread Interference and Memory Consistency Errors. 
+    Multithreaded programs may often come to a situation where multiple threads try to access the same resource and finally produce 
+    unforseen results. So, it needs to be made sure by some synchronization constructs (methods/statements/block) that only one thread 
+    can access the resource at a given point of time. 
 
+    Synchronized blocks/methods in java are marked with synchronized keyword.
 
 
 
