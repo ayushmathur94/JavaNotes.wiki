@@ -90,7 +90,7 @@ Thread Creation by implementing Runnable Interface
  2.) Block Synchronization / Statement Synchronization
 
 Method Synchronization : 
-Synchronized methods enables a simple strategy for preventing the thread interference and memory consistency errors. If an object is
+> Synchronized methods enables a simple strategy for preventing the thread interference and memory consistency errors. If an object is
 visible to more than one threads, all reads or writes to that object's fields are done through the synchronized method.
 It is not possible for two invocations for synchronized methods to interleave. If one thread is executing the synchronized method , all
 other threads that invoke synchronized method on the same object will have to wait until first thread is done with the object.
