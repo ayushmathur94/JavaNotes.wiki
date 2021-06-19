@@ -98,30 +98,41 @@ Thread Creation by implementing Runnable Interface
 ### Block Synchronization : 
     All synchronized blocks synchronized on the same object can only have one thread executing inside them at a time. All other threads 
     attempting to enter the synchronized block are blocked until the thread inside synchronized block exits the block.
+    If we only need to execute some subsequent lines of code not all lines of code within a method, then we should synchronize only 
+    block of the code within which required lines exists. This way we can ensure that other threads can execute rest of the lines within 
+    the same method without any interruption.
 
 ### Monitors
-The Synchronization is implemented in Java with a concept called monitors. Only one thread can own a monitor at a given time. 
-When a thread acquires a lock, it is said to have entered the monitor. All other threads attempting to enter the locked monitor 
-will be suspended until the first thread exists the monitor.
-
-
-If we only need to execute some subsequent lines of code not all lines of code within a method, then we should synchronize only 
-block of the code within which required lines exists. This way we can ensure that other threads can execute rest of the lines within the same method without any interruption.
+    The Synchronization is implemented in Java with a concept called monitors. Only one thread can own a monitor at a given time. 
+    When a thread acquires a lock, it is said to have entered the monitor. All other threads attempting to enter the locked monitor 
+    will be suspended until the first thread exists the monitor.
 
 
 wait()
 notify()
 notifyAll()
 
-wait() :
-The java.lang.Object.wait() is used to pause the current thread and causes current thread to wait until another thread calls/invokes 
-the notify() or notifyAll() method.
+### wait() :
+     The java.lang.Object.wait() is used to pause the current thread and causes current thread 
+     to wait until another thread calls/invokes the notify() or notifyAll() method.
+     The current thread must own this object's monitor. The thread releases ownership of  
+     this monitor and waits until another thread notifies thread waiting on this object's monitor
+     to wake up through a call to the notify() method or notifyAll() method. The thread then waits 
+     until it can re-obtain ownership of the monitor and resumes execution.
 
-The current thread must own this object's monitor. The thread releases ownership of this monitor and waits until another thread notifies
-thread waiting on this object's monitor to wake up through a call to the notify() method or notifyAll() method. The thread then waits until it can re-obtain ownership of the monitor and resumes execution.
+### notify() : 
+     notify() method wakes up a single thread that called wait() on the same object. It wakes up a single thread that is waiting on the 
+     object's monitor. If multiple threads are waiting on this object and we use notify() method, then only one thread get the 
+     notification /awakened and the remaining thread have to wait for further notification. The choice is arbitrary and occurs at the 
+     discretion of the implementation.
+notify() method should only be called by a thread that is the owner of this object's monitor. It should be noted that calling notify()
+does not actually give up lock on a resource.  It tells a waiting thread that it (the waiting thread) can wake up. However, the lock is not actually given up until the notifier's  synchronized block has completed. So, if a notifier (thread) calls notify() on a resource but the notifier still need to perform 10 seconds of actions on the resource within its synchronized block, the thread that had been waiting will need to wait atleast another 10 seconds for the notifier to release the lock on the object , even though notify() had been called.
 
-notify() : 
-notify() method wakes up a single thread that called wait() on the same object. It wakes up a single thread that is waiting on the object's monitor. If multiple threads are waiting on this object and we use notify() method, then only one thread get the notification /awakened and the remaining thread have to wait for further notification. The choice is arbitrary and occurs at the discretion of the implementation
+3.) notifyAll()
+notifyAll() mehtod wakes up all the threads that called wait() on the same object. When we use notifyAll() method then multiple threads get the notification but execution of threads will be performed one by one because thread requires lock and only one lock is available for one object.
+
+The highest priority thread will run first in most of the situations, though not guaranteed.
+
 
 
 
