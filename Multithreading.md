@@ -125,13 +125,19 @@ notifyAll()
      object's monitor. If multiple threads are waiting on this object and we use notify() method, then only one thread get the 
      notification /awakened and the remaining thread have to wait for further notification. The choice is arbitrary and occurs at the 
      discretion of the implementation.
-notify() method should only be called by a thread that is the owner of this object's monitor. It should be noted that calling notify()
-does not actually give up lock on a resource.  It tells a waiting thread that it (the waiting thread) can wake up. However, the lock is not actually given up until the notifier's  synchronized block has completed. So, if a notifier (thread) calls notify() on a resource but the notifier still need to perform 10 seconds of actions on the resource within its synchronized block, the thread that had been waiting will need to wait atleast another 10 seconds for the notifier to release the lock on the object , even though notify() had been called.
+     notify() method should only be called by a thread that is the owner of this object's monitor. It should be noted that calling 
+     notify() does not actually give up lock on a resource.  It tells a waiting thread that it (the waiting thread) can wake up. 
+     However, the lock is not actually given up until the notifier's  synchronized block has completed. So, if a notifier (thread) calls 
+     notify() on a resource but the notifier still need to perform 10 seconds of actions on the resource within its synchronized block, 
+     the thread that had been waiting will need to wait atleast another 10 seconds for the notifier to release the lock on the object , 
+     even though notify() had been called.
 
-3.) notifyAll()
-notifyAll() mehtod wakes up all the threads that called wait() on the same object. When we use notifyAll() method then multiple threads get the notification but execution of threads will be performed one by one because thread requires lock and only one lock is available for one object.
+### notifyAll()
+    notifyAll() mehtod wakes up all the threads that called wait() on the same object. When we use notifyAll() method then multiple 
+    threads get the notification but execution of threads will be performed one by one because thread requires lock and only one lock is 
+    available for one object. The highest priority thread will run first in most of the situations, though not guaranteed.
 
-The highest priority thread will run first in most of the situations, though not guaranteed.
+
 
 
 
