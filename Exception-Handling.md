@@ -4,7 +4,7 @@
 
 **Exception Hierarchy :**
     
-      All exception and error types are sub classes of class Throwable, which is base class of hierarchy. 
+      All exception and error types are sub classes of Throwable class, which is base class of hierarchy. 
       One branch is headed by Exception. This class is used for exceptional conditions that user programs should catch. 
       NullPointerException is an example of such an exception.
       Another branch, Error are used by JVM (Java Vitrual Machine) and JRE (Java Runtime Environment) to indicate errors having related 
@@ -40,10 +40,24 @@ and it can be used with the main() method also.
 We use try-catch block for exception handling in our code. try is the start of the block and contains set of statements where an exception can occur. catch is at the end of the try block to handle the exceptions. We can have multiple catch blocks with a try block.
 The try-catch block can be nested too. The catch block requires a parameter that should be of type Exception. 
 > A generic catch block can handle all the exceptions. <br/>
- If you are wondering why we need other catch handlers when we have a generic that can handle all. This is because in generic exception handler you can display a message but you are not sure for which type of exception it may trigger so it will display the same message for all the exceptions and user may not be able to understand which exception occurred. Thats the reason you should place is at the end of all the specific exception catch blocks.
+ If you are wondering why we need other catch handlers when we have a generic that can handle all. This is because in generic exception handler you can display a message but you are not sure for which type of exception it may trigger so it will display the same message for all the exceptions and user may not be able to understand which exception occurred. Thats the reason you should place is at the end of all the specific exception catch blocks. try-catch blocks can be nested similar to if-else statements.
 
 4.) finally : 
-the finally block is optional and can be used only with try-catch block. Since exception halts the process of execution, we might have some resources open that will not get closed, so we can use the finally block. The finally block gets executed always, whether an exception occurred or not.
+the finally block is optional and can be used only with try-catch block. Since exception halts the process of execution, we might have some resources open that will not get closed, so we can use the finally block. The finally block gets executed always, whether an exception occurred or not. We can have only one finally block with a try-catch statement.
+
+
+
+### Errors: 
+Errors are exceptional scenarios that are out of the scope of application and it’s not possible to anticipate and recover from them. For example, hardware failure, JVM crash, or out-of-memory error. That’s why we have a separate hierarchy of errors and we should not try to handle these situations. Some of the common Errors are OutOfMemoryError and StackOverflowError.
+
+
+Checked Exceptions: Checked Exceptions are exceptional scenarios that we can anticipate in a program and try to recover from it. For example, FileNotFoundException. We should catch this exception and provide a useful message to the user and log it properly for debugging purposes. The Exception class is the parent class of all Checked Exceptions. If we are throwing a checked exception, we must catch it in the same method or we have to propagate it to the caller using the throws keyword.
+In Java, exceptions under Error and RuntimeException classes are unchecked exceptions, everything else under throwable is checked.
+
+
+
+
+
 
 **
 Checked Exceptions – These are recoverable. These are derived from the Exception class. For example, IOException and FileNotFoundException are checked exceptions.
