@@ -56,17 +56,24 @@ Checked Exceptions: Checked Exceptions are exceptional scenarios that we can ant
 
 Runtime Exceptions : Runtime Exceptions are caused by bad programming. For example, trying to retrieve an element from the Array. We should check the length of the array first before trying to retrieve the element otherwise it might throw ArrayIndexOutOfBoundException at runtime. RuntimeException class is parent class of all runtime exceptions. If we are throwing any runtime exception in a method, it’s not required to specify them in the method signature throws clause. Runtime exceptions can be avoided with better programming. In Java, exceptions under Error and RuntimeException classes are unchecked exceptions, everything else under throwable is checked.
 
-Java Exception and all of its subclasses don’t provide any specific methods and all of the methods are defined in the base class – Throwable. The Throwable class implements the Serializable interface for interoperability.
+Java Exception and all of its subclasses don’t provide any specific methods and all of the methods are defined in the base class – Throwable. The Throwable class implements the Serializable interface for interoperability. Some of the useful methods of Throwable class are :
+
+public String getMessage() – This method returns the message String of Throwable and the message can be provided while creating the exception through its constructor.
 
 
-**
-Checked Exceptions – These are recoverable. These are derived from the Exception class. For example, IOException and FileNotFoundException are checked exceptions.
+public String getLocalizedMessage() – This method is provided so that subclasses can override it to provide a locale-specific message to the calling program. Throwable class implementation of this method use getMessage() method to return the exception message.
+
+
+public synchronized Throwable getCause() – This method returns the cause of the exception or null if the cause is unknown.
+
+
+public String toString() – This method returns the information about Throwable in String format, the returned String contains the name of Throwable class and localized message.
+
+
+public void printStackTrace() – This method prints the stack trace information to the standard error stream, this method is overloaded and we can pass PrintStream or PrintWriter as an argument to write the stack trace information to the file or stream.
 
 
 
+[Read This For More](https://www.journaldev.com/1696/exception-handling-in-java)
 
 
-
-Unchecked Exceptions – These are not recoverable and occur at runtime. These are derived from java.lang.RuntimeException class. For example, NullPointerException and IllegalArgumentException are unchecked exceptions.
-
-Java being an object oriented programming language, whenever an error occurs while executing a statement, creates an exception object and then the normal flow of the program halts
