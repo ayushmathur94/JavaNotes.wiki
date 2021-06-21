@@ -13,14 +13,16 @@
 ![exceptionhie](https://github.com/ayushmathur94/JavaNotes/blob/master/ExceptionH.png)
 
 
+**How Java Handles Exceptions ?**
+  
+    Java is an object-oriented programming language. So whenever an error occurs while executing a statement, it creates an exception     
+    object. The normal flow of the program halts and JRE tries to find someone that can handle the raised exception.
+    The exception object contains a lot of debugging information such as method hierarchy, line number where the exception occurred, 
+    type of exception, etc. When the exception occurs in a method, the process of creating the exception object and handing it over to 
+    the runtime environment is called “throwing the exception”.
 
-
-How Java Handles Exceptions ?
-Java is an object-oriented programming language. So whenever an error occurs while executing a statement, it creates an exception object. The normal flow of the program halts and JRE tries to find someone that can handle the raised exception.
-
-The exception object contains a lot of debugging information such as method hierarchy, line number where the exception occurred, type of exception, etc. When the exception occurs in a method, the process of creating the exception object and handing it over to the runtime environment is called “throwing the exception”.
-
-
+    Once the runtime system receives the exception object, it tries to find the handler for the exception. Exception handler is the block of code that can process exception object.
+The logic to find the exception handler is simple - starting the search . if methods call statck is A->B->C and exception is raised in method C , then the search for appropriate handler will move from C->B->A.
 
 
 **
