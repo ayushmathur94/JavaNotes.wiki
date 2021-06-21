@@ -39,8 +39,8 @@ and it can be used with the main() method also.
 3.) try catch : 
 We use try-catch block for exception handling in our code. try is the start of the block and contains set of statements where an exception can occur. catch is at the end of the try block to handle the exceptions. We can have multiple catch blocks with a try block.
 The try-catch block can be nested too. The catch block requires a parameter that should be of type Exception. 
-> A generic catch block can handle all the exceptions.
-*** If you are wondering why we need other catch handlers when we have a generic that can handle all. This is because in generic exception handler you can display a message but you are not sure for which type of exception it may trigger so it will display the same message for all the exceptions and user may not be able to understand which exception occurred. Thats the reason you should place is at the end of all the specific exception catch blocks.
+> A generic catch block can handle all the exceptions. <br/>
+ If you are wondering why we need other catch handlers when we have a generic that can handle all. This is because in generic exception handler you can display a message but you are not sure for which type of exception it may trigger so it will display the same message for all the exceptions and user may not be able to understand which exception occurred. Thats the reason you should place is at the end of all the specific exception catch blocks.
 
 4.) finally : 
 the finally block is optional and can be used only with try-catch block. Since exception halts the process of execution, we might have some resources open that will not get closed, so we can use the finally block. The finally block gets executed always, whether an exception occurred or not.
