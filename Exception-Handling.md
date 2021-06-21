@@ -1,11 +1,14 @@
-What is an Exception ?
-Exception is an unwanted event that interrupts the normal flow of the program. 
+**What is an Exception ?**
+      
+     Exception is an unwanted event that interrupts the normal flow of the program. 
 
-Exception Hierarchy :
-All exception and error types are sub classes of class Throwable, which is base class of hierarchy. 
-One branch is headed by Exception. This class is used for exceptional conditions that user programs should catch. NullPointerException is an example of such an exception.
-Another branch, Error are used by JVM (Java Vitrual Machine) and JRE (Java Runtime Environment) to indicate errors having related with 
-the runtime environment itself. StackOverflowError is an example of such error.
+**Exception Hierarchy :**
+    
+      All exception and error types are sub classes of class Throwable, which is base class of hierarchy. 
+      One branch is headed by Exception. This class is used for exceptional conditions that user programs should catch. 
+      NullPointerException is an example of such an exception.
+      Another branch, Error are used by JVM (Java Vitrual Machine) and JRE (Java Runtime Environment) to indicate errors having related 
+      with the runtime environment itself. StackOverflowError is an example of such error.
 
 How Java Handles Exceptions ?
 Java is an object-oriented programming language. So whenever an error occurs while executing a statement, it creates an exception object. The normal flow of the program halts and JRE tries to find someone that can handle the raised exception.
