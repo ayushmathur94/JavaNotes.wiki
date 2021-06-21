@@ -52,9 +52,9 @@ Errors are exceptional scenarios that are out of the scope of application and it
 
 
 Checked Exceptions: Checked Exceptions are exceptional scenarios that we can anticipate in a program and try to recover from it. For example, FileNotFoundException. We should catch this exception and provide a useful message to the user and log it properly for debugging purposes. The Exception class is the parent class of all Checked Exceptions. If we are throwing a checked exception, we must catch it in the same method or we have to propagate it to the caller using the throws keyword.
-In Java, exceptions under Error and RuntimeException classes are unchecked exceptions, everything else under throwable is checked.
 
 
+Runtime Exceptions : Runtime Exceptions are caused by bad programming. For example, trying to retrieve an element from the Array. We should check the length of the array first before trying to retrieve the element otherwise it might throw ArrayIndexOutOfBoundException at runtime. RuntimeException class is parent class of all runtime exceptions. If we are throwing any runtime exception in a method, it’s not required to specify them in the method signature throws clause. Runtime exceptions can be avoided with better programming. In Java, exceptions under Error and RuntimeException classes are unchecked exceptions, everything else under throwable is checked.
 
 
 
