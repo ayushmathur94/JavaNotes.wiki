@@ -56,7 +56,7 @@ Checked Exceptions: Checked Exceptions are exceptional scenarios that we can ant
 
 Runtime Exceptions : Runtime Exceptions are caused by bad programming. For example, trying to retrieve an element from the Array. We should check the length of the array first before trying to retrieve the element otherwise it might throw ArrayIndexOutOfBoundException at runtime. RuntimeException class is parent class of all runtime exceptions. If we are throwing any runtime exception in a method, it’s not required to specify them in the method signature throws clause. Runtime exceptions can be avoided with better programming. In Java, exceptions under Error and RuntimeException classes are unchecked exceptions, everything else under throwable is checked.
 
-
+Java Exception and all of its subclasses don’t provide any specific methods and all of the methods are defined in the base class – Throwable. The Throwable class implements the Serializable interface for interoperability.
 
 
 **
