@@ -10,6 +10,11 @@
       Another branch, Error are used by JVM (Java Vitrual Machine) and JRE (Java Runtime Environment) to indicate errors having related 
       with the runtime environment itself. StackOverflowError is an example of such error.
 
+![exceptionhie](https://github.com/ayushmathur94/JavaNotes/blob/master/ExceptionH.png)
+
+
+
+
 How Java Handles Exceptions ?
 Java is an object-oriented programming language. So whenever an error occurs while executing a statement, it creates an exception object. The normal flow of the program halts and JRE tries to find someone that can handle the raised exception.
 
