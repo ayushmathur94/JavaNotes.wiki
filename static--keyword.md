@@ -2,6 +2,9 @@
 
 **static keyword is used to create a Class level variable in java. &nbsp; i.e. static variables and methods are part of the class, not the instances of the class.** 
 
+(A class variable is a variable declared with the static modifier of which a single copy exists, regardless of how many instances of the class exist. )
+
+
 The static variable gets memory only once in the class area at the time of class loading.
 
 When a member is declared static, it can be accessed before any objects of its class are created, and without reference to any object.
