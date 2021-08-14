@@ -38,7 +38,7 @@ ________________________________________________________________________________
 
 * Since static variables are shared across all the instances of Object, they are not thread safe.
 
-[we can change static var value](https://github.com/ayushmathur94/JavaNotes/blob/master/src/static_keyword/static_variable/CanVChngeStaticVarVal/CanChangeStaticVarVal.java)
+[we can change static variable value](https://github.com/ayushmathur94/JavaNotes/blob/master/src/static_keyword/static_variable/CanVChngeStaticVarVal/CanChangeStaticVarVal.java)
 
 
 _____________________________________________________________________________________________________________
