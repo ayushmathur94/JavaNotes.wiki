@@ -83,4 +83,11 @@ The keyword “super” came into the picture with the concept of Inheritance.
 
 _**If a subclass constructor invokes a constructor of its superclass, either explicitly or implicitly, you might think that a whole chain of constructors called, all the way back to the constructor of Object Class. This, in fact, is the case. It is called constructor chaining.**_
 
+## Q. When can you use the super keyword?
+When you create a subclass instance, you’re also creating an instance of the parent class, which is referenced to by the super reference variable.
 
+ The uses of the Java super Keyword are- 
+
+* To refer to an immediate parent class instance variable, use super.
+* The keyword super can be used to call the method of an immediate parent class.
+* Super() can be used to call the constructor of the immediate parent class.
