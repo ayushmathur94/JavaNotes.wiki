@@ -8,7 +8,7 @@ The access modifiers specifies **the accessibility or scope of a field, method, 
 * <code> If a class is “public” then we can access it from anywhere, i.e from any other class located in any other packages etc.
 * <code> We can have only one “public” class in a source file and file name should be same as the public class name.
 * <code> If the class has “default access” then it can be accessed only from other classes in the same package.
-* <code> For example, if a class is having default access then it will not be visible in other packages and hence methods and variables of the class will also be not visible. Therefore member access modifier rules get applied after the class level access rules.
+* <code> For example, if a class is having default access then it will not be visible in other packages and hence methods and variables of the class will also be not visible. Therefore, member’s access modifier rules get applied after the class level access modifier rules.
 _____________________________________________________________________________________________________________________
 
 ### II. Java Access Modifiers with Class Members
