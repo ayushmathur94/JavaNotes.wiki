@@ -30,12 +30,12 @@ If the final variable data type is mutable, we can call the methods to change th
 eg
 Reference final variable :
 When a final variable is a reference to an object, then this final variable is called reference final variable. For example, a final StringBuffer variable looks like
-
+<pre>
 final StringBuffer sb;
-
+</pre>
 As you know that a final variable cannot be re-assign. But in case of a reference final variable, internal state of the object pointed by that reference variable can be changed. Note that this is not re-assigning. This property of final is called non-transitivity. 
  
-
+<pre>
 class Gfg 
 { 
     public static void main(String[] args)  
@@ -52,13 +52,13 @@ class Gfg
         System.out.println(sb); 
     }     
 } 
-
+</pre>
 
  Local Final Variables
 
 When a final variable is created inside a method, it’s called a local final variable.
 
-
+<pre>
 void foo(int[] ints) {
 	final int x = 10;
 	final boolean flag;
@@ -68,23 +68,24 @@ void foo(int[] ints) {
 		System.out.println(i);
 	}
 }
+</pre>
 We are able to use the final keyword in the enhanced for loop (for each loop) because when the for loop iteration is finished, a new variable is created every time. Since the i variable goes out of scope with each iteration of the loop, it is actually re-declaration each iteration, allowing the same token (i.e. i) to be used to represent multiple variables.The same is not true with the normal for loop, so the below code will throw compile-time error.
 
-
+<pre>
 // The final local variable j cannot be assigned. 
 // It must be blank and not using a compound assignment
 for(final int j = 0; j< ints.length; j++) {
 	System.out.println(j);
 }
 
-
+</pre>
 ++++++++++++++++++++++++++++++++++++++++++++++++++++
 Final Class
 
 When a class is declared as final, we can't extend it.
  The perfect example of the final class in JDK is the String class.
 If you have to create an immutable class, you have to mark it as a final class.
-
+<pre>
 
 final class SecureAccess{
 	
@@ -93,6 +94,7 @@ final class SecureAccess{
 //compile time error
 //class MoreSecureAccess extends SecureAccess {}
 
+</pre>
 +++++++++++++++++++++++++++++++++++++++++++++++++
 
 Final methods
@@ -101,7 +103,7 @@ When a method is marked as final, it's called a final method. A final method can
  For example, Object class wait() and notify() methods are final and we can't override them in our implementation classes.
 
 Overloading is allowed for the final methods. eg
-
+<pre>
 package com.journaldev.examples;
 
 public class Base {
@@ -121,4 +123,4 @@ class Child extends Base{
 	// void foo(int i) {}
 }
 
-
+</pre>
