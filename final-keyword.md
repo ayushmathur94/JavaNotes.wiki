@@ -54,7 +54,7 @@ class Gfg
 } 
 </pre>
 
- Local Final Variables
+ **Local Final Variables**
 
 When a final variable is created inside a method, it’s called a local final variable.
 
@@ -80,7 +80,7 @@ for(final int j = 0; j< ints.length; j++) {
 
 </pre>
 ++++++++++++++++++++++++++++++++++++++++++++++++++++
-Final Class
+## Final Class
 
 When a class is declared as final, we can't extend it.
  The perfect example of the final class in JDK is the String class.
@@ -97,7 +97,7 @@ final class SecureAccess{
 </pre>
 +++++++++++++++++++++++++++++++++++++++++++++++++
 
-Final methods
+## Final methods
 
 When a method is marked as final, it's called a final method. A final method can't be overridden in the subclass. Therefore, If you want the method implementation to remain same for all the subclasses, mark them as a final method.
  For example, Object class wait() and notify() methods are final and we can't override them in our implementation classes.
