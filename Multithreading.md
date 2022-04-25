@@ -11,37 +11,33 @@ Concurrency :
 Java provides multithreading support with the Thread class and an application can create multiple threads executing concurrently.
 
 
-
 ### Definition of Multithreading
-    Multithreading is the process of creating multiple threads in Java Stack Area for executing multiple tasks 
-    concurrently to finish their execution in short time by using processor/CPU ideal time effectively. 
+ Multithreading is the process of creating multiple threads in Java Stack Area for executing multiple tasks 
+ concurrently to finish their execution in short time by using processor/CPU ideal time effectively. 
 
 
 ### Definition of Thread  
-    A thread is a stack created in Java Stack Area. It is a lightweight sub process that executes some task. 
-    It is a separate path of execution because each thread runs in a different stack frame. 
-    A process may contain multiple threads. Threads share the process resources but still they execute independently.
+A thread is a stack created in Java Stack Area.<br> It is a lightweight sub process that executes some task. <br>
+It is a separate path of execution because each thread runs in a different stack frame. <br>
+A process may contain multiple threads. Threads share the process resources but still they execute independently.
 
 
-Types of Threads :
-  
-    1. Daemon Threads / Service Threads  
-    2. Non daemon / User Threads / Custom Threads 
+### Types of Threads :
+ 1. Daemon Threads / Service Threads  
+ 2. Non daemon / User Threads / Custom Threads 
 
 
 
 **Daemon Threads :**   
-     
-    Daemon thread in Java are those threads that runs in the background and mostly created by JVM for performing background tasks
-    like Garbage collection and other housekeeping tasks.
-    These are low priority threads (in context of JVM).
+Daemon thread in Java are those threads that runs in the background and mostly created by JVM for performing background tasks
+    like Garbage collection and other housekeeping tasks. <br>
+    These are low priority threads (in context of JVM). <br>
     They do not prevent the JVM from exiting (even if the daemon thread itself is running) when all the user threads finish their 
     execution. ie. JVM doesn't wait for any daemon thread to finish before exiting.
 
-**User Threads** 
-
-    A thread that executes main logic of the project is called non daemon or user thread.
-    User Thread or Non-Daemon are designed to execute specific/complex tasks. 
+**User Threads :** <br>
+A thread that executes main logic of the project is called non daemon or user thread. <br>
+    User Thread or Non-Daemon are designed to execute specific/complex tasks. <br>
     The JVM exits when the last non-daemon thread exits. If the main thread wasn't non-daemon 
     then the JVM would start up and see that there were no non-daemon threads running and would 
     shutdown immediately. So therefore the main thread must be a non-daemon thread. 
@@ -49,25 +45,25 @@ Types of Threads :
 
 
 
-Thread Creation
+## Thread Creation
 
-    We can create a thread by 
-    1.) Extending Thread Class
-    2.) Implementing Runnable Interface
+We can create a thread by <br>
+   <b>1.) Extending Thread Class <br>
+    <b>2.) Implementing Runnable Interface
 
 
-Thread Creation by extending Thread Class
+### Thread Creation by extending Thread Class
 
-    We create a class that extends the java.lang.Thread Class. This class overrides the run() method
-    present in Thread Class. A Thread begins its life inside run() method. We create an object of 
+  We create a class that extends the java.lang.Thread Class. <br> This class overrides the run() method
+    present in Thread Class. <br> A Thread begins its life inside run() method. <br>We create an object of 
     our class and call start() method to start the execution of a thread. start() method invokes
     run() method on the Thread.
     example (give example)
 
 
-Thread Creation by implementing Runnable Interface
+### Thread Creation by implementing Runnable Interface
    
-    We create a new class which implements java.lang.Runnable interface and override run() method.
+  We create a new class which implements java.lang.Runnable interface and override run() method. <br>
     Then we instantiate a Thread class object and call start() method on this object.
 
 
