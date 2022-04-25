@@ -101,7 +101,7 @@ We can create a thread by <br>
 ### Monitors
   The Synchronization is implemented in Java with a concept called monitors. <br> Only one thread can own a monitor at a given time. 
    <br> When a thread acquires a lock, it is said to have entered the monitor. All other threads attempting to enter the locked monitor 
-    will be suspended until the first thread exists the monitor.
+    will be suspended until the first thread exits the monitor.
 
 
 
