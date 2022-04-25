@@ -76,48 +76,45 @@ We can create a thread by <br>
 
    <b> Synchronized blocks/methods in java are marked with synchronized keyword. </b>
 
-    > If an object is shared by multiple threads, then there is need of synchronization in order to avoid the object's state getting 
+ *   If an object is shared by multiple threads, then there is need of synchronization in order to avoid the object's state getting 
       corrupted. Synchronization is needed when Object is mutable(ie can be changed). <br> 
-    > If shared object is immutable or all the threads which share the same object are only reading the object's state not 
+ *   If shared object is immutable or all the threads which share the same object are only reading the object's state not 
       modifying then we don't need to synchronize it. <br>
 
- **Java provides two Synchronization Methodologies :
- 1.) Method Synchronization
- 2.) Block Synchronization / Statement Synchronization**
+ Java provides two Synchronization Methodologies : <br>
+ <b>1.) Method Synchronization <br>
+ <b>2.) Block Synchronization / Statement Synchronization
 
 ### Method Synchronization : 
-    Synchronized methods enables a simple strategy for preventing the thread interference and memory consistency errors. If an object 
+  Synchronized methods enables a simple strategy for preventing the thread interference and memory consistency errors. If an object 
     is visible to more than one threads, all reads or writes to that object's fields are done through the synchronized method.
-    It is not possible for two invocations for synchronized methods to interleave. If one thread is executing the synchronized method , 
+    <br>It is not possible for two invocations for synchronized methods to interleave. If one thread is executing the synchronized method , 
     all other threads that invoke synchronized method on the same object will have to wait until first thread is done with the object.
 
 ### Block Synchronization : 
-    All synchronized blocks synchronized on the same object can only have one thread executing inside them at a time. All other threads 
+  All synchronized blocks synchronized on the same object can only have one thread executing inside them at a time. All other threads 
     attempting to enter the synchronized block are blocked until the thread inside synchronized block exits the block.
-    If we only need to execute some subsequent lines of code not all lines of code within a method, then we should synchronize only 
+  <br>  If we only need to execute some subsequent lines of code not all lines of code within a method, then we should synchronize only 
     block of the code within which required lines exists. This way we can ensure that other threads can execute rest of the lines within 
     the same method without any interruption.
 
 ### Monitors
-    The Synchronization is implemented in Java with a concept called monitors. Only one thread can own a monitor at a given time. 
-    When a thread acquires a lock, it is said to have entered the monitor. All other threads attempting to enter the locked monitor 
+  The Synchronization is implemented in Java with a concept called monitors. <br> Only one thread can own a monitor at a given time. 
+   <br> When a thread acquires a lock, it is said to have entered the monitor. All other threads attempting to enter the locked monitor 
     will be suspended until the first thread exists the monitor.
 
 
-wait()
-notify()
-notifyAll()
 
 ### wait() :
-     The java.lang.Object.wait() is used to pause the current thread and causes current thread 
-     to wait until another thread calls/invokes the notify() or notifyAll() method.
+   The java.lang.Object.wait() is used to pause the current thread and causes current thread 
+     to wait until another thread calls/invokes the notify() or notifyAll() method. <br>
      The current thread must own this object's monitor. The thread releases ownership of  
      this monitor and waits until another thread notifies thread waiting on this object's monitor
      to wake up through a call to the notify() method or notifyAll() method. The thread then waits 
      until it can re-obtain ownership of the monitor and resumes execution.
 
 ### notify() : 
-     notify() method wakes up a single thread that called wait() on the same object. It wakes up a single thread that is waiting on the 
+   notify() method wakes up a single thread that called wait() on the same object. It wakes up a single thread that is waiting on the 
      object's monitor. If multiple threads are waiting on this object and we use notify() method, then only one thread get the 
      notification /awakened and the remaining thread have to wait for further notification. The choice is arbitrary and occurs at the 
      discretion of the implementation.
@@ -129,7 +126,7 @@ notifyAll()
      even though notify() had been called.
 
 ### notifyAll()
-    notifyAll() mehtod wakes up all the threads that called wait() on the same object. When we use notifyAll() method then multiple 
+  notifyAll() mehtod wakes up all the threads that called wait() on the same object. When we use notifyAll() method then multiple 
     threads get the notification but execution of threads will be performed one by one because thread requires lock and only one lock is 
     available for one object. The highest priority thread will run first in most of the situations, though not guaranteed.
 
