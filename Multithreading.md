@@ -68,18 +68,18 @@ We can create a thread by <br>
 
 
 ## Synchronization
-    Threads communicates primarily by sharing access to fields and object references fields refers to. This form of communication 
-    is extremely efficient, but makes two kinds of errors possible: Thread Interference and Memory Consistency Errors. 
-    Multithreaded programs may often come to a situation where multiple threads try to access the same resource and finally produce 
-    unforseen results. So, it needs to be made sure by some synchronization constructs (methods/statements/block) that only one thread 
-    can access the resource at a given point of time. 
+   Threads communicates primarily by sharing access to fields and object references fields refers to. This form of communication 
+    is extremely efficient, but makes two kinds of errors possible: <b>Thread Interference </b> and <b>Memory Consistency Errors. </b> 
+   <br> Multithreaded programs may often come to a situation where multiple threads try to access the same resource and finally produce 
+    unforseen results. So, it needs to be made sure by some <b>synchronization</b> constructs (methods/statements/block) that <b>only one thread 
+    can access the resource at a given point of time. </b>
 
-    Synchronized blocks/methods in java are marked with synchronized keyword.
+   <b> Synchronized blocks/methods in java are marked with synchronized keyword. </b>
 
     > If an object is shared by multiple threads, then there is need of synchronization in order to avoid the object's state getting 
-      corrupted. Synchronization is needed when Object is mutable(ie can be changed). 
+      corrupted. Synchronization is needed when Object is mutable(ie can be changed). <br> 
     > If shared object is immutable or all the threads which share the same object are only reading the object's state not 
-      modifying then we don't need to synchronize it.
+      modifying then we don't need to synchronize it. <br>
 
  **Java provides two Synchronization Methodologies :
  1.) Method Synchronization
