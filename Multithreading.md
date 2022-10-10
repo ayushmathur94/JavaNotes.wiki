@@ -325,5 +325,5 @@ The reason for this is straightforward. When you called to wait on the produce t
 
 There is a second way around this problem. You can use a second variant of wait().
 
-</pre>void wait(long timeout)  </pre>
+<pre>void wait(long timeout)  </pre>
 This would make the calling thread sleep only for a time specified. 
